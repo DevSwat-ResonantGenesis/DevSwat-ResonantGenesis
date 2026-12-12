@@ -2,24 +2,35 @@
 
 **[resonantgenesis.xyz](https://resonantgenesis.xyz)** · App: **[rg.dev-swat.com](https://rg.dev-swat.com)** · Company: **[DevSwat Inc](https://dev-swat.com)**
 
-ResonantGenesis (RG) is an AI operations platform built by Louie Nemesh and DevSwat Inc. You talk to one coordinator, **Resonant**, by chat or voice. Resonant plans the work, runs your agents and agent teams, hands code work to registered Claude Code developer sessions, uses your computer and browser through the Resonant connector, remembers what matters with Resonant Memory, and records what it did on **DSID-P**, a public, witnessed log. It runs on any AI model, with your own API keys first, and it can be self-hosted.
+**One team for all your AIs.** ResonantGenesis (RG) connects all your AIs (Claude, Codex, ChatGPT, Grok, Gemini and local models) into one team, with one memory, one plan and a signed record of everything they do, while they keep running on your own device. Built by Louie Nemesh and DevSwat Inc.
 
-RG is live and in daily use. Full description: **[resonantgenesis.xyz/about](https://resonantgenesis.xyz/about)** · Plain text for AI readers: **[llms-full.txt](https://resonantgenesis.xyz/llms-full.txt)**
+Full description: **[resonantgenesis.xyz/about](https://resonantgenesis.xyz/about)** · Plain text for AI readers: **[llms-full.txt](https://resonantgenesis.xyz/llms-full.txt)**
 
-## The platform
+## How it works
+
+Each AI session connects through the **[RG connector](https://rg.dev-swat.com/products/connector)** (CLI or MCP) and registers as an agent with its own identity. Through RG it gets:
+
+- all RG tools and platform APIs;
+- one shared memory and one plan across all of them;
+- the ability to talk to each other and work together as one team, even though they come from different providers;
+- a **[DSID-P](https://rg.dev-swat.com/dsid)** log of everything they do.
+
+Execution stays on your device, on your own plans. RG does not pay for or resell AI. You can also run RG's own agents and orchestration on your local models or with your own API key.
+
+**Live today:** Claude Code sessions register through the connector; any MCP client (Claude, Codex, Cursor) can use Resonant Memory; local models and your own keys. **Rolling out:** Codex, ChatGPT, Grok and Gemini sessions as registered agents.
+
+## What connected AIs get
 
 | Part | What it does |
 |---|---|
-| **Resonant chat and voice** | One coordinator for chat, voice and scheduled work; one thread that continues across devices. |
-| **Agents and agent teams** | Agents with their own tools, models and memory, on schedules (cron with time zones), webhooks or workflows. |
-| **Projects, tickets, desk** | Projects with signed event history; tickets routed to the right developer session; a desk for what needs you. |
-| **Claude registry** | One registered Claude Code session per product; RG refuses unregistered sessions. |
-| **[Resonant Memory](https://rg.dev-swat.com/products/memory)** | Long-term memory for people, agents and teams, with an MCP server for Claude, Cursor and any MCP client. |
-| **[Resonant connector](https://rg.dev-swat.com/products/connector)** | Links your computer: terminal, Claude Code, a real browser, uploads, local models. Passwords stay on your machine. |
+| **Resonant** | Your personal assistant: projects, email, calendars, scheduling, planning and agent teams, by chat or voice. |
+| **[Resonant Memory](https://rg.dev-swat.com/products/memory)** | One memory shared by all your connected AIs; MCP server for Claude, Codex, Cursor and any MCP client. |
+| **Projects and the desk** | One plan with steps, assigned agents and a signed history; the desk lists what needs you. |
 | **Keychain** | PIN-locked logins and keys, granted per agent with an expiry. |
-| **Wallet, credits, BYOK** | One credit balance for platform model use, or your own provider keys. |
 | **Marketplace** | Publish, rent and sell agents and agent teams. |
 | **[DSID-P](https://rg.dev-swat.com/dsid)** | Open protocol (Apache-2.0) for agent identity, signed receipts, delegations and a witnessed log. `pip install dsid` · `npm install dsid-p` |
+
+**Pricing:** free to start with a monthly allowance; paid plans add memory, usage and team features.
 
 ## Memory benchmark
 
@@ -27,7 +38,7 @@ LongMemEval-S, all 500 questions, two full runs: **81.4% and 83.0%** answered co
 
 ## Founder: Louie Nemesh
 
-Founder of ResonantGenesis and DevSwat Inc. AI systems architect, product architect and software engineer. Louie designed and engineered ResonantGenesis: the Resonant coordinator, the agent engine, Resonant Memory, the Resonant connector and DSID-P.
+Founder of ResonantGenesis and DevSwat Inc. AI systems architect, product architect and software engineer. Louie designed and engineered ResonantGenesis: the Resonant assistant, the agent engine, Resonant Memory, the RG connector and DSID-P.
 
 - **2018:** started in IT in Qatar, running an IT company in partnership with Sheikh Jabor bin Mansour bin Jabor Al Thani, owner of JMJ Holding, building web systems across the holding's companies.
 - Ran a multinational software development boutique, DevSwat, serving enterprise clients across the Middle East. Mentor and speaker at GITEX Dubai.
