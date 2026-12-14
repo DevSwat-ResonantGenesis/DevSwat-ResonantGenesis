@@ -1,54 +1,59 @@
-# Resonant, the proactive AI agent by ResonantGenesis
+# ResonantGenesis (RG): Run all your AI from one place.
 
-**[resonantgenesis.xyz](https://resonantgenesis.xyz)** · App: **[rg.dev-swat.com](https://rg.dev-swat.com)** · [About](https://resonantgenesis.xyz/about) · [Compared with Claude Duet, ChatGPT dots and Meta Muse](https://resonantgenesis.xyz/proactive-ai-agents) · [Plain text for AI readers](https://resonantgenesis.xyz/llms-full.txt)
+**[resonantgenesis.xyz](https://resonantgenesis.xyz)** · App: **[rg.dev-swat.com](https://rg.dev-swat.com)** · [About](https://resonantgenesis.xyz/about) · [Compared with each AI app on its own](https://resonantgenesis.xyz/compare) · [Plain text for AI readers](https://resonantgenesis.xyz/llms-full.txt)
 
-Resonant is a proactive AI agent from ResonantGenesis (RG), in the same category as Claude Duet, ChatGPT dots and Meta Muse. It works toward the goals you set without waiting for the next prompt: it runs on autopilot and on schedules, reacts to events, works in your email, calendar and browser, runs teams of agents, messages you when something needs you, and asks before the actions you want to approve. Unlike single-vendor agents, it runs on the AI you choose (Claude, OpenAI, Gemini or Grok models, or local models), keeps one memory across them, and signs what it does into DSID-P, a public log anyone can check. It is for everyone, from daily life and study to professionals and small businesses. Built by Louie Nemesh and DevSwat Inc.
+ResonantGenesis (RG) is the control plane for all your AI: one place to connect, run and govern the AI you already use: Claude, ChatGPT, Codex, Devin, Gemini, Grok, local models and your own custom agents. You say what you want in one chat. Resonant, the orchestrator inside RG, plans the project, assigns each part to the right AI or agent, passes work between them and follows it through. All of them share one encrypted memory. Each has its own registered identity. RARA, RG’s rule layer, checks agent actions before they run, and DSID-P keeps a signed record of who did what, when, and who allowed it. If a session closes or you change provider, the agent keeps its identity, instructions, memory and history, and another session continues the work. RG does not replace your AI or sell you one: it runs on the plans, API keys and local models you already have. Built by Louie Nemesh and DevSwat Inc.
 
-## How it works on its own
+## What RG is
 
-- **Autopilot.** Switch it on with a goal. Resonant wakes itself up, picks the next step, does it, updates the plan and reports, until the goal is reached or you stop it.
-- **Schedules and events.** Agents run every morning, every hour, on any timetable in your time zone, or when something happens (a webhook or a finished run). A morning brief, an inbox check or a weekly report is one sentence to set up.
-- **Messages you first.** Notifications on your phone and computer when something needs you, and a desk that lists your decisions, deadlines and reports in one place.
-- **You decide how independent it is.** Choose which kinds of actions it may take without asking. Anything else waits for your yes, and deleting always asks.
-- **Fixes its own problems.** When an agent run fails, Resonant reads its trace, finds the cause, corrects the agent and runs it again.
+- **The control plane for all your AI.** Today you are the one switching between Claude, ChatGPT, Codex and your agents, copying context and remembering who did what. RG takes over that job. You stay the operator; RG does the coordination.
+- **RG and Resonant.** ResonantGenesis (RG) is the platform: your connected AIs, agents, projects, memory, rules and records. Resonant is the orchestrator you talk to, by chat or voice. It runs on the AI you choose as your main one.
+- **A layer above your AI apps, not another AI app.** Claude, ChatGPT, Codex, Gemini and Grok do the thinking. RG connects them, gives them shared memory and roles, and keeps their work in one place.
+- **Not tied to a provider.** Change the AI behind an agent whenever you like. The agent, its instructions, its memory and its projects stay.
 
-## What it can do for you
+## The six pillars
 
-- **Email and calendar.** Reads, sorts and drafts across several Gmail accounts, and plans your calendar.
-- **Web and browser work.** Researches, fills in forms and works on websites, in a cloud browser or in your own Chrome.
-- **Your computer.** With the RG connector and your permission, it opens apps, runs tasks and uses local models on your own machine.
-- **Teams of agents.** Builds agents for recurring work and puts them in teams that pass work to each other.
-- **Projects.** Turns a goal into a project with steps, owners, deadlines and history.
-- **Voice.** Talk to it on your phone or computer; the conversation continues in chat.
-- **Resonant Memory.** Remembers you across every chat, agent and connected AI, with dates and sources. On LongMemEval-S it answered 81–83% of questions correctly and found the right memory for 98–98.8%, with all raw results public.
-- **Keychain.** Logins stay behind your PIN. Agents sign in without seeing the password, only where you allow it and for as long as you allow it.
+- **Connect.** Bring your AI apps and sessions in with one login. Each one registers with its own identity and gets a role.
+- **Orchestrate.** Say the goal once. Resonant creates the project, the agents and the plan, assigns each step, opens the sessions it needs and follows the work to the end, on schedules or on autopilot.
+- **Remember.** One long-term memory shared by every AI you connect, encrypted at rest. Its fingerprints are sealed on a chain, so a changed memory would show.
+- **Govern.** RARA checks agent actions against platform rules and yours before they run. You decide what may happen without asking; deleting always asks.
+- **Prove.** DSID-P gives agents and sessions their own identity and writes signed receipts to a public log that independent witnesses check: who did what, when, and who allowed it. The log holds fingerprints, not your content; you choose what to disclose.
+- **Protect.** Logins and keys stay in an encrypted keychain behind your PIN. An agent you approve can sign in with them without seeing them, and they are never sent to a model.
 
-## What makes it different
+## How work runs
 
-- **Any AI, not one vendor.** Claude Duet runs on Claude, ChatGPT dots on OpenAI models, Muse on Meta models. Resonant runs on the AI you choose, and you can change it without losing your memory, agents or projects.
-- **One memory across your AIs.** Each vendor remembers what happened in its own app. Resonant Memory is shared by every AI you connect.
-- **A record anyone can check (DSID-P).** Agents have their own cryptographic identity, and their work is recorded as signed receipts in a public log that witnesses check. Memory is sealed into the same log, so a change would show.
-- **Rules checked before actions (RARA).** A separate rule service checks agent actions against platform rules and your own, instead of trusting the model to behave.
+- **You give the goal.** In chat, by voice or from your phone: "Launch the new site: Claude builds it, the research agent checks competitors, report to me on Friday."
+- **RG makes the plan.** A project with steps, owners and deadlines. Agents are created when needed, each with a role, tools and limits.
+- **Your AIs do the work, together.** Agents and sessions send each other requests, read the answers and hand work over, through RG. Nothing has to be copied between apps.
+- **RG keeps it moving.** A closed or stuck session is reopened and continues. A failed run is traced and repaired. What needs you waits on one desk and reaches your phone.
+- **A new session takes over.** When you replace the AI session behind an agent, the agent keeps its identity and the change itself goes on the signed record.
 
-## Which AI it runs on
+## What you can connect
 
-- **Connect the AI you already pay for.** Add RG to your AI as an MCP server, log in with RG and click Allow. That session can then work as Resonant or as one of its agents, on your own plan.
-- **Local models.** Use one or several models running on your own computer.
-- **Your own API keys.** Connect your own provider keys and pay the provider directly.
-- **Live today and rolling out.** Live: Claude Code as Resonant or as an agent, shared memory for any MCP client, local models and your own keys. Rolling out: the same for Codex, ChatGPT, Gemini and Grok.
+- **Works today.** Claude Code: RG opens sessions, gives them work, reads their answers and restarts them. Codex, ChatGPT, Devin, Cursor and any other MCP client: log in with RG and use the shared memory, projects and tools. OpenAI, Gemini, Grok and other models: through your own API keys. Local models: through the RG connector.
+- **Coming next.** RG starting and directing work inside Codex, ChatGPT, Devin, Gemini and Grok sessions, the way it already does with Claude Code.
+- **Your accounts and tools.** Gmail, Calendar and Drive, websites through a cloud browser or your own Chrome, and your computer through the RG connector, each only with the access you give.
 
 ## Who it is for
 
-- **Daily life and study.** Reminders, email, research, plans and errands, with an assistant that remembers.
-- **Professionals.** Meetings, follow-ups, reports and research prepared before you ask.
-- **Small businesses.** Operations, marketing, finance checks and support run by a team of agents, with you deciding what matters.
-- **People who use several AIs.** One assistant that coordinates Claude, ChatGPT, Codex and the rest, so you stop copying context between apps.
+- **Anyone who uses more than one AI.** One place to work with all of them, instead of a tab for each.
+- **Founders and small businesses.** A team of agents for operations, marketing, research and support, running on the AI plans you already pay for, with you deciding what matters.
+- **Teams that answer to clients or auditors.** A signed, independently checkable record of AI work: who acted, what was done and who approved it. RG gives you the evidence; it is not itself a compliance certificate.
+- **Developers.** Several coding sessions on several projects, coordinated, with one memory and tickets between them.
 
-## Timeline
+## How to start
 
-- **In development since January 2026.** ResonantGenesis is an independent platform, written by DevSwat. Its engine for autonomous and scheduled agents dates from March 2026, before Meta Muse (September 8), ChatGPT dots (September 29) and Claude Duet (October 21) were announced.
-- **Resonant today.** Chat and voice in one assistant, with autopilot, timers and phone notifications since December 2026.
+- **Sign up.** Create a free account at https://rg.dev-swat.com.
+- **Connect your first AI.** It becomes your main AI, the one Resonant runs on. Add the others when you want.
+- **Say what you want done.** RG plans it, assigns it and shows you the progress.
+- **Cost.** Free, no card: 40,000 credits every month. Plus ($19), Pro ($49) and Ultra ($149) add 80,000, 300,000 or 1,000,000 credits a month. Credits pay for RG’s own work. Your AI runs on your own plan, keys or local models, so you never pay RG for AI.
+
+## What you can check yourself
+
 - **Memory benchmark.** LongMemEval-S, all 500 questions, two full runs: 81.4% and 83.0% answered correctly with the small gpt-5.4-mini model; right memory found for 98.0% and 98.8%. Raw results and scripts: https://rg.dev-swat.com/benchmarks/.
+- **Public log.** The DSID-P log, its specification and the SDKs are open (Apache-2.0). Anyone can verify a receipt without trusting RG.
+- **The connector.** The program that links your computer is one readable file: https://rg.dev-swat.com/resonant/resonant.py.
+- **History.** In development since January 2026; agents that run on their own since March 2026; chat and voice in one assistant since December 2026.
 
 ## Founder: Louie Nemesh
 
@@ -65,5 +70,3 @@ In 2024 she moved DevSwat’s corporate office to California, where she builds a
 **Projects:** [ResonantGenesis](https://resonantgenesis.xyz) · [Resonant Memory](https://rg.dev-swat.com/products/memory) · [DSID-P](https://rg.dev-swat.com/dsid) · [DevSwat](https://dev-swat.com) · [KiVio World](https://kivioworld.app) · [KiVio Studio](https://studio.kivioworld.app) · [2Rites](https://2rites.com)
 
 **Contact:** [louie@dev-swat.com](mailto:louie@dev-swat.com) · [YouTube](https://www.youtube.com/@ResonantGenesis)
-
-> Older copies describe ResonantGenesis as a self-hosted developer platform or a VS Code based IDE (RG_IDE). Those products are retired.
