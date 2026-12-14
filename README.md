@@ -25,13 +25,13 @@ ResonantGenesis (RG) is the control plane for all your AI: one place to connect,
 - **You give the goal.** In chat, by voice or from your phone: "Launch the new site: Claude builds it, the research agent checks competitors, report to me on Friday."
 - **RG makes the plan.** A project with steps, owners and deadlines. Agents are created when needed, each with a role, tools and limits.
 - **Your AIs do the work, together.** Agents and sessions send each other requests, read the answers and hand work over, through RG. Nothing has to be copied between apps.
-- **RG keeps it moving.** A closed or stuck session is reopened and continues. A failed run is traced and repaired. What needs you waits on one desk and reaches your phone.
+- **RG keeps it moving.** A closed or stuck session is reopened and continues, or a backup session takes the run over and you are told. A failed run is traced and repaired. What needs you waits on one desk and reaches your phone.
 - **A new session takes over.** When you replace the AI session behind an agent, the agent keeps its identity and the change itself goes on the signed record.
 
 ## What you can connect
 
-- **Works today.** Claude Code: RG opens sessions, gives them work, reads their answers and restarts them. Codex, ChatGPT, Devin, Cursor and any other MCP client: log in with RG and use the shared memory, projects and tools. OpenAI, Gemini, Grok and other models: through your own API keys. Local models: through the RG connector.
-- **Coming next.** RG starting and directing work inside Codex, ChatGPT, Devin, Gemini and Grok sessions, the way it already does with Claude Code.
+- **Works today.** Claude Code and Codex: RG gives sessions work, reads their answers and continues them, and one takes over when the other is out. ChatGPT, Devin, Cursor and any other MCP client: log in with RG and use the shared memory, projects and tools. OpenAI, Gemini, Grok and other models: through your own API keys. Local models: through the RG connector.
+- **Coming next.** RG starting and directing work inside ChatGPT, Devin, Gemini and Grok sessions, the way it already does with Claude Code and Codex.
 - **Your accounts and tools.** Gmail, Calendar and Drive, websites through a cloud browser or your own Chrome, and your computer through the RG connector, each only with the access you give.
 
 ## Who it is for
