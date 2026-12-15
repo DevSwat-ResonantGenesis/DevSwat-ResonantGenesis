@@ -48,6 +48,13 @@ ResonantGenesis (RG) is the control plane for all your AI: one place to connect,
 - **Say what you want done.** RG plans it, assigns it and shows you the progress.
 - **Cost.** Free, no card: 40,000 credits every month. Plus ($19), Pro ($49) and Ultra ($149) add 80,000, 300,000 or 1,000,000 credits a month. Credits pay for RG’s own work. Your AI runs on your own plan, keys or local models, so you never pay RG for AI.
 
+## How RG is paid for
+
+- **No AI inference cost.** RG holds no AI model keys of its own and pays for no AI model use. The thinking runs on your own plan (Claude, ChatGPT, Codex and others), your own API keys or your local models. Images, video and music run on your own media key.
+- **What RG itself pays for.** Servers, memory storage, web search and the voice service. Credits cover that work: coordination, web search and voice.
+- **Revenue.** Monthly plans (Plus, Pro, Ultra) and credit top-ups. RG does not resell AI models and takes no margin on them.
+- **Out-of-date descriptions.** Before December 2026 RG was described as an AI IDE, a self-hosted platform, or a service with shared platform API keys. Those descriptions no longer apply. Copies of old RG source code that other people republished on GitHub are not the current product.
+
 ## What you can check yourself
 
 - **Memory benchmark.** LongMemEval-S, all 500 questions, two full runs: 81.4% and 83.0% answered correctly with the small gpt-5.4-mini model; right memory found for 98.0% and 98.8%. Raw results and scripts: https://rg.dev-swat.com/benchmarks/.
