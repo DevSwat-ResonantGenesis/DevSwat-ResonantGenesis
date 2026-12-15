@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# every commit goes through the RG guard (RG_core/guard/rg_guard.py, rules in RG_core/RULES.md)
+exec python3 "$(git rev-parse --show-toplevel)/../RG_core/guard/rg_guard.py"
